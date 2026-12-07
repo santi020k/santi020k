@@ -1,0 +1,19 @@
+{
+  "repository": "santi020k/santi020k",
+  "default_branch": "main",
+  "local_refs": {
+    "refs/heads/ci/quality-v2-adoption": "a3d501d83352a392c30a0a2aaef8cc07f5650a17",
+    "refs/heads/main": "a4d89fe18b47fc9e82e205d0eb57b42c960e5733"
+  },
+  "worktrees": [
+    {
+      "name": "Projects/santi020k/santi020k",
+      "branch": "main",
+      "head": "a4d89fe18b47fc9e82e205d0eb57b42c960e5733",
+      "staged_snapshot": null,
+      "working_snapshot": "40ce2172999ab75369e5fe921186eac39ba59701",
+      "files_changed": 1
+    }
+  ],
+  "stashes": []
+}
