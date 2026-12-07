@@ -176,3 +176,9 @@ Language totals reflect public repository code, not proficiency. [Explore my rep
 Have a team that needs hands-on technical leadership, a platform to modernize, or a developer workflow to improve? I’d like to hear what you’re working on.
 
 **[hi@santi020k.com](mailto:hi@santi020k.com)** · [Connect on LinkedIn](https://linkedin.com/in/santi020k) · [santi020k.com](https://santi020k.com/)
+
+## License
+
+No repository-wide license is currently declared for this profile. Linked
+projects retain their own licenses; their source and asset terms are documented
+in the corresponding repositories.
