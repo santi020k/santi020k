@@ -70,7 +70,7 @@ I build tools around problems I encounter in my own projects: consistent interfa
 | **[Dep Beacon](https://github.com/santi020k/dep-beacon)** | Dependency versions, update guidance, and OSV vulnerability signals inside VS Code and Zed. [Explore →](https://beacon.santi020k.com/) |
 | **[Santi020k Theme](https://github.com/santi020k/santi020k-theme)** | A shared violet palette for editors, terminals, browsers, and web interfaces. [Explore →](https://theme.santi020k.com/) |
 
-Also building [Commitprompt](https://github.com/santi020k/commitprompt) for Conventional Commits, [OG](https://github.com/santi020k/og) for social images, and [Auth](https://github.com/santi020k/auth) for reusable authentication policy.
+Also building [Commitprompt](https://github.com/santi020k/commitprompt) for Conventional Commits, [OG](https://github.com/santi020k/og) for social images, [Tilde](https://github.com/santi020k/tilde) for fast spell checking in code and docs, and [Auth](https://github.com/santi020k/auth) for reusable authentication policy.
 
 ## Products
 
@@ -129,7 +129,7 @@ I write about the systems I build and the tradeoffs behind them. Start with:
 
 ## Community
 
-I co-organized **[ReactJS Colombia](https://santi020k.com/portfolio/react-js-colombia/)** from 2017 to 2025, through meetups, workshops, and mentorship for a group of 2,500+ members. We’re preparing a new community for 2027. I speak about frontend architecture, developer experience, and engineering leadership.
+I’m a community organizer in Medellín. Since 2017, I’ve helped co-organize **[ReactJS Colombia](https://santi020k.com/portfolio/react-js-colombia/)** through meetups, workshops, and mentorship for a group of 2,500+ members. We’re preparing a new community for 2027. I speak about frontend architecture, developer experience, and engineering leadership.
 
 **Surviving Technical Interviews in React** · ReactJS Medellín, 2024\
 [Watch the talk](https://www.youtube.com/watch?v=UtBZP93cOUs) · [Browse the slides](https://interviews.santi020k.com/1) · [More talks and workshops](https://santi020k.com/speaking/)
