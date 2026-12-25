@@ -107,8 +107,8 @@ Medium’s article pages blocked direct automated requests; the author feed retu
 its latest published titles, dates, and links successfully. Do not confuse a 200
 response containing a browser challenge with verified profile content.
 
-Keep source-available licensing distinct from open source: Observatory is described
-as source-available. Auth has its own integration and maturity constraints; avoid
+Keep source-available licensing distinct from open source: Observatory's
+repository is private, so the profile doesn't link to it. Auth has its own integration and maturity constraints; avoid
 claiming universal or production-ready authentication. Private-source products
 link to their public websites, not inaccessible source repositories. Store approval,
 launch status, and version claims require a fresh public check before adding them.
@@ -173,20 +173,20 @@ made by this repository.
 
 **Bio draft**
 
-> Engineering leader & full-stack architect. Building developer tools and native products. ReactJS Colombia co-organizer. Medellín · Remote worldwide.
+> Lead frontend engineer. Design systems, developer experience and tools for reliable AI-written code. Creator of Lumen UI and Pawl. Medellín · Remote.
 
 **Six recommended pins, in order**
 
 1. `lumen`: design systems and accessible UI.
-2. `astro-doctor`: framework tooling and diagnostics.
+2. `pawl`: quality checks for AI-written code.
 3. `quality`: systems tooling across languages.
-4. `eslint-config-basic`: maintainable JavaScript and TypeScript standards.
+4. `astro-doctor`: framework tooling and diagnostics.
 5. `dep-beacon`: editor integrations and dependency intelligence.
 6. `santi020k-theme`: a cohesive, cross-tool visual identity.
 
 **LinkedIn headline draft**
 
-> Engineering Leader & Full-Stack Architect | Developer Experience, Design Systems & Native Products | ReactJS Colombia
+> Lead Frontend Engineer | Design Systems & Developer Experience | React, Next.js, TypeScript | Creator of Lumen UI and Pawl
 
 **Suggested LinkedIn Featured links**
 

@@ -6,7 +6,7 @@
 <h1 align="center">Santiago Molina</h1>
 
 <p align="center">
-  <strong>Engineering leader · Full-stack architect · Product builder</strong><br />
+  <strong>Lead frontend engineer · Design systems · Developer experience</strong><br />
   Medellín, Colombia · Working with teams worldwide
 </p>
 
@@ -31,7 +31,7 @@
   </a>
 </p>
 
-I help teams modernize systems, improve developer experience, and ship with confidence. Since 2014, my work has spanned commerce, sports media, esports, developer tools, and native apps. I stay close to the code while helping teams make clearer technical decisions.
+I lead front-end work and build the shared systems behind it: design systems, quality checks, and release workflows. Since 2014, I’ve worked on commerce, sports media, and esports products, and led an engineering team of 16. These days I also build tools that keep AI-written code reliable.
 
 [Selected work](#selected-work) · [Developer tools](#developer-tools) · [Products](#products) · [How I work](#how-i-work) · [Writing](#writing) · [Community](#community) · [Activity](#github-activity)
 
@@ -39,12 +39,12 @@ I help teams modernize systems, improve developer experience, and ship with conf
 
 - **Lead** — Resilient systems, clearer architecture, and delivery practices teams can trust.
 - **Build** — Open-source tools that make interface quality and engineering feedback easier to repeat.
-- **Share** — Practical writing, workshops, and community work through ReactJS Colombia.
+- **Share** — Practical writing and talks, and a new developer community planned for 2027.
 
 ## Selected work
 
 **[Void.GG — technical leadership](https://santi020k.com/portfolio/void/)**\
-Led architecture and delivery across web, mobile, backend, and real-time esports systems. Improved performance and deployment workflows while helping a 14-person team deliver.
+Led architecture and delivery across web, mobile, backend, and real-time esports systems. Improved performance and deployment workflows while leading an engineering team that grew to 16.
 
 **[X Games — full-stack engineering](https://santi020k.com/portfolio/xgames/)**\
 Built live-stream access controls, geo-aware experiences, and Google Ad Manager integrations for a sports media platform with demanding event windows.
@@ -64,13 +64,13 @@ I build tools around problems I encounter in my own projects: consistent interfa
 | Project | What it helps with |
 | :--- | :--- |
 | **[Lumen UI](https://github.com/santi020k/lumen)** | Accessible components and shared design foundations for Astro, React, Web Components, and native interfaces. [Explore →](https://lumen.santi020k.com/) |
+| **[Pawl](https://github.com/santi020k/pawl)** | Catches new lint errors, silenced rules, and weakened tests in AI-written code, without fixing the whole backlog first. [Explore →](https://pawl.santi020k.com/) |
 | **[Astro Doctor](https://github.com/santi020k/astro-doctor)** | Diagnostics for performance, accessibility, security, and Astro best practices, in the editor and CI. [Explore →](https://doctor.santi020k.com/) |
 | **[Quality](https://github.com/santi020k/quality)** | One predictable command to run the right code-quality tools across languages and platforms. [Explore →](https://quality.santi020k.com/) |
-| **[ESLint Config Basic](https://github.com/santi020k/eslint-config-basic)** | JavaScript and TypeScript flat configs with framework detection and focused integrations. [Explore →](https://eslint.santi020k.com/) |
 | **[Dep Beacon](https://github.com/santi020k/dep-beacon)** | Dependency versions, update guidance, and OSV vulnerability signals inside VS Code and Zed. [Explore →](https://beacon.santi020k.com/) |
 | **[Santi020k Theme](https://github.com/santi020k/santi020k-theme)** | A shared violet palette for editors, terminals, browsers, and web interfaces. [Explore →](https://theme.santi020k.com/) |
 
-Also building [Commitprompt](https://github.com/santi020k/commitprompt) for Conventional Commits, [OG](https://github.com/santi020k/og) for social images, and [Auth](https://github.com/santi020k/auth) for reusable authentication policy. [Observatory](https://github.com/santi020k/observatory) brings repository, package, and product signals together in a source-available operations dashboard.
+Also building [Commitprompt](https://github.com/santi020k/commitprompt) for Conventional Commits, [OG](https://github.com/santi020k/og) for social images, and [Auth](https://github.com/santi020k/auth) for reusable authentication policy.
 
 ## Products
 
@@ -112,6 +112,7 @@ I write about the systems I build and the tradeoffs behind them. Start with:
 
 - **[How I Built the santi020k Developer Tool Ecosystem](https://santi020k.com/blog/building-santi020k-developer-tool-ecosystem/)** — How the tools connect across real projects.
 - **[Why Developer Experience Work Should Be Measured Like Product Work](https://santi020k.com/blog/why-developer-experience-work-should-be-measured-like-product-work/)** — Making engineering improvements visible.
+- **[A Lint Ratchet for AI-Written Code](https://santi020k.com/blog/a-lint-ratchet-for-ai-written-code/)** — How Pawl holds the line when an agent writes the code.
 - **[AI Coding Is Probabilistic. Your Delivery Process Should Not Be.](https://santi020k.com/blog/ai-coding-is-probabilistic-your-delivery-process-should-not-be/)** — Why fast code generation still needs dependable verification.
 
 ### Latest on Medium
@@ -128,7 +129,7 @@ I write about the systems I build and the tradeoffs behind them. Start with:
 
 ## Community
 
-I’ve helped co-organize **[ReactJS Colombia](https://santi020k.com/portfolio/react-js-colombia/)** since 2017, through meetups, workshops, and mentorship. I speak about frontend architecture, developer experience, and engineering leadership.
+I co-organized **[ReactJS Colombia](https://santi020k.com/portfolio/react-js-colombia/)** from 2017 to 2025, through meetups, workshops, and mentorship for a group of 2,500+ members. We’re preparing a new community for 2027. I speak about frontend architecture, developer experience, and engineering leadership.
 
 **Surviving Technical Interviews in React** · ReactJS Medellín, 2024\
 [Watch the talk](https://www.youtube.com/watch?v=UtBZP93cOUs) · [Browse the slides](https://interviews.santi020k.com/1) · [More talks and workshops](https://santi020k.com/speaking/)
