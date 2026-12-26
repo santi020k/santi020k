@@ -1,12 +1,12 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-dark.svg" />
-  <img src="./assets/profile-light.svg" alt="Calm systems. Clear delivery." width="1200" />
+  <img src="./assets/profile-light.svg" alt="I build products and the tools behind them." width="1200" />
 </picture>
 
 <h1 align="center">Santiago Molina</h1>
 
 <p align="center">
-  <strong>Lead frontend engineer · Design systems · Developer experience</strong><br />
+  <strong>Lead Product Engineer · Full-Stack Web &amp; Mobile</strong><br />
   Medellín, Colombia · Working with teams worldwide
 </p>
 
@@ -27,39 +27,42 @@
 
 <p align="center">
   <a href="mailto:hi@santi020k.com?subject=Engineering%20leadership%20opportunity">
-    <img src="https://img.shields.io/badge/Available_for-tech_lead%2C_staff_%26_leadership_roles-EEE9F7?style=flat-square&amp;labelColor=620AE6&amp;color=EEE9F7" alt="Available for tech lead, staff, and engineering leadership roles" />
+    <img src="https://img.shields.io/badge/Available_for-lead_%26_staff_product_engineering_roles-EEE9F7?style=flat-square&amp;labelColor=620AE6&amp;color=EEE9F7" alt="Available for lead and staff product engineering roles" />
   </a>
 </p>
 
-I lead front-end work and build the shared systems behind it: design systems, quality checks, and release workflows. Since 2014, I’ve worked on commerce, sports media, and esports products, and led an engineering team of 16. These days I also build tools that keep AI-written code reliable.
+I build web and mobile products, from the first screen to the APIs behind it. Since 2014 I’ve worked on everything from live sports broadcasts to tools for real estate brokers. I stay close to the code when I lead a team.
 
-[Selected work](#selected-work) · [Developer tools](#developer-tools) · [Products](#products) · [How I work](#how-i-work) · [Writing](#writing) · [Community](#community) · [Activity](#github-activity)
+[Products](#products) · [Selected work](#selected-work) · [Developer tools](#developer-tools) · [How I work](#how-i-work) · [Writing](#writing) · [Community](#community) · [Activity](#github-activity)
 
-## Current focus
+## Products
 
-- **Lead** — Resilient systems, clearer architecture, and delivery practices teams can trust.
-- **Build** — Open-source tools that make interface quality and engineering feedback easier to repeat.
-- **Share** — Practical writing and talks, and a new developer community planned for 2027.
+- **[RoadScore](https://roadscore.santi020k.com/)** lets a passenger run a game for the whole car with one phone, even without a signal. *React Native · Expo · TypeScript*
+- **[PostLens](https://postlens.santi020k.com/)** helps photographers review and edit photos on their iPhone or iPad. The core analysis runs on the device. *SwiftUI · PhotoKit · Vision*
+- **[Between Contractions](https://between.santi020k.com/)** keeps timing simple on a phone or watch, with optional partner coordination. *SwiftUI · Kotlin · Cloudflare*
+- **[Coolstead](https://coolstead.santi020k.com/)** puts Mac temperatures and optional fan controls in the menu bar. *Swift · macOS*
+
+[Browse all projects and case studies →](https://santi020k.com/projects/)
 
 ## Selected work
 
-**[Void.GG — technical leadership](https://santi020k.com/portfolio/void/)**\
-Led architecture and delivery across web, mobile, backend, and real-time esports systems. Improved performance and deployment workflows while leading an engineering team that grew to 16.
+**[Void.GG — from first launch to technical leadership](https://santi020k.com/portfolio/void/)**\
+I joined a stalled esports project and helped it launch within six months. I went on to lead a distributed team of nearly 16 across web, mobile and backend. We improved API caching, real-time updates and the way we released changes.
 
-**[X Games — full-stack engineering](https://santi020k.com/portfolio/xgames/)**\
-Built live-stream access controls, geo-aware experiences, and Google Ad Manager integrations for a sports media platform with demanding event windows.
+**[X Games — live broadcasts](https://santi020k.com/portfolio/xgames/)**\
+I connected Sanity’s regional settings to a Next.js video player so editors could route viewers to the right broadcast without waiting for a deployment.
 
 **[Smith Commerce — storefront modernization](https://santi020k.com/portfolio/smith-commerce/)**\
-Rebuilt Marcone’s storefront around headless commerce, performance, and accessibility, with modular boundaries that let teams work independently.
+I owned Marcone’s storefront frontend through launch. Mocked OpenAPI contracts let both teams work in parallel. The rebuilt storefront’s Lighthouse score went from 35 to 98.
 
 **[Optic Power / Codepwr — product engineering](https://santi020k.com/portfolio/optic-power/)**\
-Shipped across gaming and SaaS products, including Team Liquid, NurtureBoss, and Stardust.gg, with work spanning APIs, frontend architecture, and performance.
+I worked on products for Team Liquid, NurtureBoss and Stardust.gg. I traced slow requests to API bottlenecks and database queries and helped other engineers work through changes in reviews and pairing sessions.
 
 [Explore my experience →](https://santi020k.com/work/)
 
 ## Developer tools
 
-I build tools around problems I encounter in my own projects: consistent interfaces, useful feedback, and dependable delivery.
+I build tools when the same problem shows up in several products. [Edge](https://github.com/santi020k/edge) shares request handling, upload checks and billing logic across Cloudflare Workers while each app keeps its own data and credentials.
 
 | Project | What it helps with |
 | :--- | :--- |
@@ -71,17 +74,6 @@ I build tools around problems I encounter in my own projects: consistent interfa
 | **[Santi020k Theme](https://github.com/santi020k/santi020k-theme)** | A shared violet palette for editors, terminals, browsers, and web interfaces. [Explore →](https://theme.santi020k.com/) |
 
 Also building [Commitprompt](https://github.com/santi020k/commitprompt) for Conventional Commits, [OG](https://github.com/santi020k/og) for social images, [Tilde](https://github.com/santi020k/tilde) for fast spell checking in code and docs, and [Auth](https://github.com/santi020k/auth) for reusable authentication policy.
-
-## Products
-
-Personal products give me room to work across the whole experience: design, implementation, accessibility, privacy, and delivery.
-
-- **[PostLens](https://postlens.santi020k.com/)** — A visual content studio for iPhone and iPad, with core photo analysis and editing on device. *SwiftUI · PhotoKit · Vision*
-- **[Between Contractions](https://between.santi020k.com/)** — A calm, bilingual contraction timer with native apps, watches, widgets, and optional partner coordination. *SwiftUI · Kotlin · Cloudflare*
-- **[RoadScore](https://roadscore.santi020k.com/)** — An offline road-trip card game with a shared scoreboard and private trip journal. *React Native · Expo · TypeScript*
-- **[Coolstead](https://coolstead.santi020k.com/)** — A macOS menu-bar app for thermal monitoring and gradual, safety-bounded fan control. *Swift · macOS*
-
-[Browse all projects and case studies →](https://santi020k.com/projects/)
 
 ## How I work
 
@@ -108,7 +100,9 @@ My core stack is **TypeScript, React, Astro, Node.js, and Cloudflare**. My produ
 
 ## Writing
 
-I write about the systems I build and the tradeoffs behind them. Start with:
+I write about the product decisions behind my code.
+
+- **[Why I Built Between Contractions](https://santi020k.com/blog/why-i-built-between-contractions/)** — How much attention should a timer ask for?
 
 - **[How I Built the santi020k Developer Tool Ecosystem](https://santi020k.com/blog/building-santi020k-developer-tool-ecosystem/)** — How the tools connect across real projects.
 - **[Why Developer Experience Work Should Be Measured Like Product Work](https://santi020k.com/blog/why-developer-experience-work-should-be-measured-like-product-work/)** — Making engineering improvements visible.
@@ -174,6 +168,6 @@ Language totals reflect public repository code, not proficiency. [Explore my rep
 
 ## Let’s build something useful
 
-Have a team that needs hands-on technical leadership, a platform to modernize, or a developer workflow to improve? I’d like to hear what you’re working on.
+Building a web or mobile product? Tell me what your users are trying to do and where your team is getting stuck.
 
 **[hi@santi020k.com](mailto:hi@santi020k.com)** · [Connect on LinkedIn](https://linkedin.com/in/santi020k) · [santi020k.com](https://santi020k.com/)
