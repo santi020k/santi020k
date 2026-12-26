@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.2.0 — Unreleased
+
+- Lead with full-stack product engineering and show the products before the tooling.
+- Match both header themes and profile copy to the Santi020k.dev identity.
+- Document the proposed bio, pins and featured case studies.
+
 ## 1.1.0 — 2026-09-30
 
 - Added branded Website, Résumé, LinkedIn, Email, and availability badges.

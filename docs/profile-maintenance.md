@@ -10,11 +10,11 @@ procedure are tracked in `CHANGELOG.md`.
 ## Content structure
 
 1. Identity, positioning, and direct contact links.
-2. Selected professional work, linked to public case studies.
-3. Six featured developer tools, followed by a short wider-ecosystem paragraph.
-4. Four personal products, linked to public product websites.
+2. Four personal products, linked to public product websites.
+3. Selected professional work, linked to public case studies.
+4. Shared backend infrastructure, six developer tools and related projects.
 5. Working principles and a compact technology summary.
-6. Three curated website articles and three automatically refreshed Medium posts.
+6. Five curated website articles and three automatically refreshed Medium posts.
 7. Community contributions and a recorded talk.
 8. GitHub activity cards, a visible contribution snake, and a clear invitation to collaborate.
 
@@ -173,27 +173,28 @@ made by this repository.
 
 **Bio draft**
 
-> Lead frontend engineer. Design systems, developer experience and tools for reliable AI-written code. Creator of Lumen UI and Pawl. Medellín · Remote.
+> Lead Product Engineer. I build web and mobile apps, the APIs behind them and tools like Lumen UI and Pawl. Medellín, Colombia.
 
 **Six recommended pins, in order**
 
-1. `lumen`: design systems and accessible UI.
-2. `pawl`: quality checks for AI-written code.
-3. `quality`: systems tooling across languages.
-4. `astro-doctor`: framework tooling and diagnostics.
-5. `dep-beacon`: editor integrations and dependency intelligence.
-6. `santi020k-theme`: a cohesive, cross-tool visual identity.
+1. `lumen` for web and native interfaces.
+2. `edge` for request handling across Workers.
+3. `auth` for accounts and sessions.
+4. `pawl` for checks on new code and tests.
+5. `quality` for release workflows across languages.
+6. `astro-doctor` for tooling and accessibility.
 
 **LinkedIn headline draft**
 
-> Lead Frontend Engineer | Design Systems & Developer Experience | React, Next.js, TypeScript | Creator of Lumen UI and Pawl
+> Lead Product Engineer | Full-Stack Web & Mobile | React, TypeScript, Node.js
 
 **Suggested LinkedIn Featured links**
 
-- [Professional work](https://santi020k.com/work/).
-- [Developer-tool ecosystem article](https://santi020k.com/blog/building-santi020k-developer-tool-ecosystem/).
-- [Lumen UI](https://lumen.santi020k.com/).
-- [Speaking and community](https://santi020k.com/speaking/).
+- [Void.GG · Taking a stalled product to launch](https://santi020k.com/portfolio/void/)
+- [X Games · Giving editors control of live streams](https://santi020k.com/portfolio/xgames/)
+- [RoadScore · An offline game for one shared phone](https://roadscore.santi020k.com/)
+- [PostLens · On-device photo editing](https://postlens.santi020k.com/)
+- [Lumen UI · One design language across platforms](https://lumen.santi020k.com/)
 
 Do not automatically alter GitHub pins, bio, LinkedIn, repository topics, or
 website content. Keep iteration commits on the active release branch. Publishing the README

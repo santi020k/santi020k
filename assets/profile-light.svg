@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
-  <title id="title">Calm systems. Clear delivery.</title>
+  <title id="title">I build products and the tools behind them.</title>
   <desc id="desc">Santiago Molina's violet identity with three connected, layered interface panels.</desc>
   <!-- Colors from @santi020k/theme: theme-bg, surface, line, ink, ink-soft, brand, accent. -->
   <defs>
@@ -19,10 +19,10 @@
   <path d="M700 0H1180Q1200 0 1200 20V340Q1200 360 1180 360H700Z" fill="url(#grid)" opacity="0.4"/>
   <rect x="48" y="48" width="8" height="27" rx="4" fill="url(#violet)"/>
   <g font-family="'Avenir Next', 'Segoe UI', sans-serif">
-    <text x="72" y="72" font-size="27" font-weight="600" fill="hsl(268, 8%, 36%)">santi020k</text>
-    <g font-size="76" font-weight="700" letter-spacing="-3">
-      <text x="44" y="179" fill="hsl(268, 10%, 20%)">Calm systems.</text>
-      <text x="44" y="264" fill="hsl(264, 92%, 47%)">Clear delivery.</text>
+    <text x="72" y="72" font-size="27" font-weight="600" fill="hsl(268, 8%, 36%)">Santi020k.dev</text>
+    <g font-size="51" font-weight="700" letter-spacing="-1.9">
+      <text x="44" y="180" fill="hsl(268, 10%, 20%)">I build products</text>
+      <text x="44" y="249" fill="hsl(264, 92%, 47%)">and the tools behind them.</text>
     </g>
   </g>
   <path d="M763 143H725V286H1056V238" fill="none" stroke="hsl(264, 92%, 47%)" stroke-width="2"/>
